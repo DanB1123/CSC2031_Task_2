@@ -2,3 +2,8 @@ flask
 flask-wtf
 flask-sqlalchemy
 flask-login
+passlib
+pyotp
+qrcode
+pillow
+flask-limiter

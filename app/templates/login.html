@@ -1,12 +1,17 @@
 {% extends 'base.html' %}
 {% block content %}
 <h2>Login</h2>
-
 <form method="POST" novalidate>
     <label for="username">Username:</label>
     <input type="text" name="username" id="username"><br>
     <label for="password">Password:</label>
     <input type="password" name="password" id="password"><br>
+    {% if qr_code %}
+    <p>Scan this QR code with your Authenticator app:</p>
+    <img src="{{ qr_code }}"><br>
+    <label for="code">MFA Code:</label>
+    <input type="text" name="code" id="code"><br>
+    {% endif %}
     <input type="submit" value="Login">
 </form>
 

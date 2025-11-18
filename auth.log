@@ -1,0 +1,80 @@
+2025-11-18 19:19:27,526 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\danbr\OneDrive\Desktop\uni_year_2\CSC2031_task_2\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-11-18 19:25:35,930 - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\danbr\OneDrive\Desktop\uni_year_2\CSC2031_task_2\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-11-18 19:27:28,053 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 19:27:28,054 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 19:27:28,058 - INFO -  * Restarting with stat
+2025-11-18 19:27:30,014 - WARNING -  * Debugger is active!
+2025-11-18 19:27:30,019 - INFO -  * Debugger PIN: 900-847-349
+2025-11-18 19:28:02,448 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 19:28:02,448 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 19:28:02,451 - INFO -  * Restarting with stat
+2025-11-18 19:28:04,010 - WARNING -  * Debugger is active!
+2025-11-18 19:28:04,013 - INFO -  * Debugger PIN: 900-847-349
+2025-11-18 19:28:59,977 - INFO - 127.0.0.1 - - [18/Nov/2025 19:28:59] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-18 19:29:00,552 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:00] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-11-18 19:29:00,556 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:00] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-11-18 19:29:00,829 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:00] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=b2yeRtbQFUE6sLrtIuLw HTTP/1.1" 200 -
+2025-11-18 19:29:00,841 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:00] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-11-18 19:29:08,070 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:08] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-18 19:29:08,221 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:08] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-18 19:29:08,222 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:08] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-18 19:29:08,280 - INFO - 127.0.0.1 - - [18/Nov/2025 19:29:08] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=b2yeRtbQFUE6sLrtIuLw HTTP/1.1[0m" 304 -
+2025-11-18 19:30:11,402 - INFO -  * Detected change in 'C:\\Users\\danbr\\OneDrive\\Desktop\\uni_year_2\\CSC2031_task_2\\app\\__init__.py', reloading
+2025-11-18 19:30:12,025 - INFO -  * Restarting with stat
+2025-11-18 19:30:45,448 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 19:30:45,448 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 19:30:45,452 - INFO -  * Restarting with stat
+2025-11-18 19:30:46,818 - WARNING -  * Debugger is active!
+2025-11-18 19:30:46,845 - INFO -  * Debugger PIN: 900-847-349
+2025-11-18 19:30:53,198 - INFO - 127.0.0.1 - - [18/Nov/2025 19:30:53] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-18 19:30:53,445 - INFO - 127.0.0.1 - - [18/Nov/2025 19:30:53] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-11-18 19:30:53,450 - INFO - 127.0.0.1 - - [18/Nov/2025 19:30:53] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-11-18 19:30:53,500 - INFO - 127.0.0.1 - - [18/Nov/2025 19:30:53] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=GFQMPzOGmld4q0yHqdB0 HTTP/1.1" 200 -
+2025-11-18 19:33:48,180 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 19:33:48,181 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 19:33:48,184 - INFO -  * Restarting with stat
+2025-11-18 19:33:49,516 - WARNING -  * Debugger is active!
+2025-11-18 19:33:49,524 - INFO -  * Debugger PIN: 900-847-349
+2025-11-18 19:33:51,831 - INFO - 127.0.0.1 - - [18/Nov/2025 19:33:51] "GET / HTTP/1.1" 200 -
+2025-11-18 19:33:54,807 - WARNING - Failed login dan IP 127.0.0.1
+2025-11-18 19:33:54,810 - INFO - 127.0.0.1 - - [18/Nov/2025 19:33:54] "POST / HTTP/1.1" 200 -
+2025-11-18 19:34:28,803 - INFO - Login success admin IP 127.0.0.1
+2025-11-18 19:34:28,829 - INFO - 127.0.0.1 - - [18/Nov/2025 19:34:28] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-18 19:34:28,875 - INFO - 127.0.0.1 - - [18/Nov/2025 19:34:28] "GET /dashboard HTTP/1.1" 200 -
+2025-11-18 19:34:32,614 - INFO - Logout admin IP 127.0.0.1
+2025-11-18 19:34:32,617 - INFO - 127.0.0.1 - - [18/Nov/2025 19:34:32] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-18 19:34:32,660 - INFO - 127.0.0.1 - - [18/Nov/2025 19:34:32] "GET / HTTP/1.1" 200 -
+2025-11-18 19:35:13,908 - INFO - Login success user1 IP 127.0.0.1
+2025-11-18 19:35:13,910 - INFO - 127.0.0.1 - - [18/Nov/2025 19:35:13] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-18 19:35:13,948 - INFO - 127.0.0.1 - - [18/Nov/2025 19:35:13] "GET /dashboard HTTP/1.1" 200 -
+2025-11-18 19:35:19,376 - INFO - Logout user1 IP 127.0.0.1
+2025-11-18 19:35:19,378 - INFO - 127.0.0.1 - - [18/Nov/2025 19:35:19] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-18 19:35:19,438 - INFO - 127.0.0.1 - - [18/Nov/2025 19:35:19] "GET / HTTP/1.1" 200 -
+2025-11-18 19:40:10,047 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 19:40:10,049 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-18 19:40:10,053 - INFO -  * Restarting with stat
+2025-11-18 19:40:11,552 - WARNING -  * Debugger is active!
+2025-11-18 19:40:11,558 - INFO -  * Debugger PIN: 900-847-349
+2025-11-18 19:40:13,255 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:13] "GET / HTTP/1.1" 200 -
+2025-11-18 19:40:13,550 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-18 19:40:25,128 - INFO - Login success user1 IP 127.0.0.1
+2025-11-18 19:40:25,155 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:25] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-11-18 19:40:25,206 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:25] "GET /dashboard HTTP/1.1" 200 -
+2025-11-18 19:40:31,233 - INFO - Logout user1 IP 127.0.0.1
+2025-11-18 19:40:31,235 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:31] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-18 19:40:31,272 - INFO - 127.0.0.1 - - [18/Nov/2025 19:40:31] "GET / HTTP/1.1" 200 -
